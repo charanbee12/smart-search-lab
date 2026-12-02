@@ -56,5 +56,5 @@ Open http://localhost:8501 in your browser. Press `Ctrl+C` in the terminal to st
 
 Subject: Information Retrieval Systems
 basic  assignment for the implementation of the information retrival systems .
-hello babyy 
+
 
